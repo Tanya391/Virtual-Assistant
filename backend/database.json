@@ -1,0 +1,15 @@
+{
+  "users": [
+    {
+      "id": "user_1766056455878",
+      "name": "tanya",
+      "email": "tanya@gmail.com",
+      "role": "user",
+      "passwordHash": "MTIzNDU=",
+      "createdAt": 1766056455878
+    }
+  ],
+  "chats": [],
+  "notes": [],
+  "rateLimits": {}
+}
